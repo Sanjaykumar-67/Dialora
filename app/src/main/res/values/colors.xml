@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo_background">#FF302E4B</color>
+    <color name="indigo_surface">#FF3F3D5C</color>
+    <color name="call_green">#FF22E55F</color>
+    <color name="decline_red">#FFFF2D2D</color>
+    <color name="light_background">#FFDEDFE6</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lavender_muted">#FFB8B5D0</color>
+</resources>

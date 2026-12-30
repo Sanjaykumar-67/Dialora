@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">SK Dialer</string>
+    <string name="app_tagline">Offline default phone dialer</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step_label">Step %1$d of %2$d</string>
+    <string name="onboarding_role_title">Make SK Dialer your Phone app</string>
+    <string name="onboarding_role_body">To place and receive cellular calls directly through Android Telecom, set SK Dialer as your default phone handler. If you skip this, keypad dialing still opens your system dialer safely.</string>
+    <string name="onboarding_role_cta">Set as Default Phone</string>
+    <string name="onboarding_role_active">Default Phone Role Active</string>
+    <string name="onboarding_skip_for_now">Not now</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_start_dialing">Start Dialing</string>
+
+    <string name="onboarding_permissions_title">Calling permissions</string>
+    <string name="onboarding_permissions_body">Grant only what you are comfortable with. Denying any permission never crashes the app—we explain each one clearly before asking.</string>
+    <string name="perm_call_phone_title">Place Calls</string>
+    <string name="perm_call_phone_reason">Lets SK Dialer start cellular calls directly through your SIM when you tap the call button.</string>
+    <string name="perm_phone_state_title">SIM &amp; Call State</string>
+    <string name="perm_phone_state_reason">Detects SIM availability and active call status so dialing errors are explained clearly.</string>
+    <string name="perm_notifications_title">Call Notifications</string>
+    <string name="perm_notifications_reason">Needed on Android 13+ so upcoming incoming and ongoing call alerts appear reliably.</string>
+    <string name="perm_call_log_title">Call Log (Optional)</string>
+    <string name="perm_call_log_reason">Reserved for your Recents history in Phase 3. Only unlocked after SK Dialer holds the default phone role.</string>
+    <string name="perm_call_log_locked">Set SK Dialer as your default Phone app first to unlock call log permission.</string>
+
+    <string name="perm_status_granted">Granted</string>
+    <string name="perm_status_allow">Allow</string>
+    <string name="perm_status_denied">Denied</string>
+    <string name="perm_status_settings">Open Settings</string>
+
+    <string name="onboarding_privacy_title">100% offline &amp; private</string>
+    <string name="onboarding_privacy_body">SK Dialer requests no internet permission, shows no ads, and collects no analytics. Everything stays strictly on your phone.</string>
+    <string name="privacy_point_offline">Zero internet access or cloud uploads</string>
+    <string name="privacy_point_minimal">No SMS, microphone, camera, location, or overlay permissions</string>
+    <string name="privacy_point_emergency">Emergency numbers are never blocked or delayed</string>
+
+    <!-- Keypad -->
+    <string name="role_badge_default">Default Phone</string>
+    <string name="role_badge_limited">System Dialer Mode</string>
+    <string name="role_badge_cd">Dialer role status. Tap to open setup and permissions.</string>
+    <string name="toggle_dtmf_cd">Toggle keypad DTMF tones</string>
+    <string name="toggle_haptics_cd">Toggle keypad haptic feedback</string>
+    <string name="action_setup_cd">Open default dialer role and permissions</string>
+    <string name="action_paste_cd">Paste phone number from clipboard</string>
+    <string name="action_backspace_cd">Delete last digit. Long press to clear.</string>
+    <string name="action_call_cd">Place call</string>
+    <string name="keypad_hint_enter_number">Enter number</string>
+    <string name="keypad_sub_voicemail">VM</string>
+    <string name="keypad_long_press_hint">Hold 0 for +  ·  Hold 1 for voicemail</string>
+    <string name="banner_airplane_mode">Airplane mode is on. Turn it off for regular calls; emergency calls remain allowed.</string>
+    <string name="banner_no_sim">No SIM card detected. Regular calls may fail; emergency calls remain allowed.</string>
+    <string name="banner_emergency_detected">Emergency number detected — connects immediately with no delay.</string>
+    <string name="banner_limited_mode">Limited mode: tapping Call opens your system dialer.</string>
+
+    <!-- Messages -->
+    <string name="msg_clipboard_empty">Clipboard does not contain a phone number.</string>
+    <string name="msg_pasted">Number pasted from clipboard.</string>
+    <string name="msg_no_last_number">Enter a phone number to call.</string>
+    <string name="msg_last_number_recalled">Last dialed number recalled.</string>
+    <string name="msg_voicemail_unavailable">No voicemail number is configured on your SIM.</string>
+    <string name="msg_opened_system_dialer">Opened system dialer with this number.</string>
+    <string name="msg_no_dialer_app">No app on this device can handle dialing intents.</string>
+    <string name="msg_call_failed">Could not start the call. Check your SIM and signal.</string>
+    <string name="msg_ussd_fallback">Carrier codes like *#06# are handed to the system dialer when direct USSD is restricted.</string>
+    <string name="msg_role_lost">Default phone role removed. Call log access has been disabled immediately.</string>
+    <string name="msg_role_unavailable">Default phone role picker is unavailable on this device.</string>
+    <string name="msg_role_granted">SK Dialer is now your default phone app.</string>
+    <string name="msg_open_settings_hint">Enable this permission from App Info settings.</string>
+    <string name="msg_airplane_blocked">Turn off Airplane mode to place a regular call.</string>
+    <string name="msg_dtmf_on">Keypad tones on</string>
+    <string name="msg_dtmf_off">Keypad tones off</string>
+    <string name="msg_haptics_on">Haptics on</string>
+    <string name="msg_haptics_off">Haptics off</string>
+
+    <!-- Setup Bottom Sheet -->
+    <string name="sheet_title">Role &amp; Permissions</string>
+    <string name="sheet_subtitle">Phase 1 setup · Always offline</string>
+    <string name="sheet_reopen_onboarding">View guided onboarding</string>
+    <string name="sheet_open_app_settings">Open App Settings</string>
+    <string name="sheet_close">Done</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "SK Dialer",
+  "description": "Offline default phone dialer for Android powered by the Telecom framework with a deep indigo keypad and safe permission onboarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
